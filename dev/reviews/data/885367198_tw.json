@@ -678,5 +678,25 @@
     "content": "更新後沒法上傳新音頻",
     "date": "2026-10-20T22:56:02-07:00",
     "version": "9.0"
+  },
+  {
+    "country": "tw",
+    "id": "14892135674",
+    "author": "L.K-C",
+    "rating": 1,
+    "title": "Local files",
+    "content": "All the local files and all songs are gone overnight!!",
+    "date": "2026-12-09T09:23:30-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "tw",
+    "id": "3649666685",
+    "author": "slimman1222",
+    "rating": 1,
+    "title": "Can’t access OneDrive",
+    "content": "I’ve encountered a problem when I tried to access One Drive to download music to my local iPhone drive. It keeps failed and told me that there is some issue between connection. However, I tried google drive, but it works as usual. This issue just happened lately and bugged me much. Please fix it ASAP.",
+    "date": "2019-01-14T15:58:41.000Z",
+    "version": null
   }
 ]

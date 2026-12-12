@@ -28,5 +28,15 @@
     "content": "Для нескольких файлов теги надо заполнять вручную. Ну и звуковая реклама добивает приложение.",
     "date": "2020-08-30T08:39:12-07:00",
     "version": "1.5"
+  },
+  {
+    "country": "pl",
+    "id": "14886245268",
+    "author": "TRANCESONICA",
+    "rating": 4,
+    "title": "Przycinka obrazu",
+    "content": "Dałbym 5 ale nie można przycinać obrazu podając go do tagu",
+    "date": "2026-12-07T22:59:38-07:00",
+    "version": "4.4"
   }
 ]

@@ -158,5 +158,15 @@
     "content": "אפליקציה נוחה. מאוד מתקדמת  עם המון אופציות מעניינות",
     "date": "2026-05-31T12:22:16-07:00",
     "version": "8.6"
+  },
+  {
+    "country": "il",
+    "id": "14888198096",
+    "author": "Micheal__",
+    "rating": 4,
+    "title": "Feature Request: Multiple Artists Support",
+    "content": "Please add proper support for multiple artists in song metadata.\n\nCurrently, when a song contains multiple artists (e.g. Artist A feat. Artist B), Evermusic treats them as one combined artist instead of listing the song under each individual artist.\n\nI would love to see the same song appear in the library under ALL artists listed in its metadata.\n\nFor example, a collaboration between two artists should appear in both artists’ libraries, not just under one combined name.\n\nThis is a very important feature for anyone with a large music collection. I hope the developers will consider implementing it in a future update!\n\nThank you!",
+    "date": "2026-12-08T18:12:35.000Z",
+    "version": null
   }
 ]
