@@ -14,6 +14,13 @@ Files go in the SAME folder as the English original.
 
 ar, ca, cs, da, de, el, es, fi, fr, he, hi, hr, hu, id, it, ja, ko, ms, nl, no, pl, pt, ro, ru, sk, sv, th, tr, uk, vi, zh-cn, zh-tw
 
+## Core Rules (apply to every translation)
+
+1. **Every paragraph is translated in full, with nothing shortened.** Every section, paragraph, list item, table row and column, FAQ entry and image card of the English post appears in the translation. Never summarize, merge or skip text. The translation has the same number of headings, tables, list items and FAQ blocks as the English file.
+2. **The HTML, icons and shortcodes stay unchanged.** Copy every HTML tag (`<div>`, `<img>`, `<span>`, `<br>`), its attributes (`src`, `style`, `width`, `height`, `class`), image and icon paths, and every shortcode with its parameters exactly as in English. Translate only visible text: shortcode text parameters listed below (`title=`, `subtitle=`, FAQ titles), image `alt` words (the app name inside them stays), and the text between tags.
+3. **App, service and format names stay in English.** Product and app names (Evervideo, Evermusic, Flacbox, Infuse, VLC, Plex, Jellyfin and others), cloud and service names (iCloud Drive, Google Drive, Dropbox, OneDrive, MEGA, pCloud), Apple and Google terms (AirPlay, CarPlay, Chromecast, Apple TV; Picture in Picture uses the app's label for the language), protocols (SMB, WebDAV, DLNA, FTP, HLS, RTSP) and file formats and codecs (MKV, MP4, HEVC, FLAC, DTS, M3U, SRT) are never translated.
+4. **App labels use the wording from the app's own translation files.** When a post names a screen, tab, button, setting or menu path, such as "Connect > Online links > Add link", use the app's exact label for the language from `scripts/ui_translations.json` or the app's `Localizable.strings` (see App UI Menu Items below). Keep the `>` path format and the bold. Never invent or "improve" a label.
+
 ## What to Translate
 
 Each translated file is an EXACT copy of the English original with ONLY these text strings translated:
