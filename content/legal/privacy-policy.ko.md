@@ -71,6 +71,12 @@ Google Drive 계정을 애플리케이션에 연결하면 OAuth 액세스 토큰
 
 Google API에서 얻은 데이터의 사용 및 처리는 제한된 사용 요구사항을 포함한 [Google API 서비스 사용자 데이터 정책](https://developers.google.com/terms/api-services-user-data-policy)을 준수합니다.
 
+## 오디오 태그 검색 (AcoustID 및 MusicBrainz)
+
+일부 앱에서는 태그 편집기에서 오디오 태그 검색을 사용할 때 노래의 오디오 태그(제목, 아티스트, 앨범 등)를 찾을 수 있습니다. 노래를 식별하기 위해 앱은 기기에서 파일의 오디오 지문을 계산하고(음악이 어떻게 들리는지를 간략하게 요약한 것으로, 이를 통해 오디오를 복원할 수는 없습니다) 지문과 파일 길이를 [AcoustID](https://acoustid.org) 서비스로 보냅니다. 그런 다음 앱은 식별된 녹음의 세부 정보를 [MusicBrainz](https://musicbrainz.org)에서 불러옵니다. 노래가 식별되지 않으면 앱은 파일 태그의 제목, 아티스트, 앨범 또는 파일 이름으로 [MusicBrainz](https://musicbrainz.org)에서 검색합니다.
+
+오디오 파일과 개인 정보는 이러한 서비스로 전송되지 않습니다. 다른 인터넷 요청과 마찬가지로 이러한 요청에는 기기의 IP 주소가 포함됩니다.
+
 ## Google 모바일 광고
 
 당사 애플리케이션 중 일부는 수익 창출을 위해 Google Mobile Ads SDK를 사용합니다. AdMob의 성능을 개선하기 위해 Google Mobile Ads SDK는 앱에서 다음을 포함한 특정 정보를 수집할 수 있습니다:

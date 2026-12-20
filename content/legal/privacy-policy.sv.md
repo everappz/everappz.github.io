@@ -71,6 +71,12 @@ Du kan enkelt ladda ner dina personliga filer från det anslutna Google Drive-ko
 
 Vår användning och hantering av data som erhållits från Google API:er överensstämmer med [Google API Services användardatapolicy](https://developers.google.com/terms/api-services-user-data-policy), inklusive kraven för begränsad användning.
 
+## Sökning efter ljudtaggar (AcoustID och MusicBrainz)
+
+Några av våra appar kan hitta ljudtaggarna för en låt (till exempel titel, artist och album) när du använder sökningen efter ljudtaggar i taggredigeraren. För att identifiera låten beräknar appen ett ljudfingeravtryck av filen på din enhet, en kompakt sammanfattning av hur musiken låter som ljudet inte kan återskapas från, och skickar fingeravtrycket och filens längd till tjänsten [AcoustID](https://acoustid.org). Därefter hämtar appen uppgifterna om de identifierade inspelningarna från [MusicBrainz](https://musicbrainz.org). Om låten inte identifieras söker appen i [MusicBrainz](https://musicbrainz.org) med titel, artist och album från filens taggar eller filnamnet.
+
+Ljudfilen och dina personuppgifter skickas inte till dessa tjänster. Som alla förfrågningar över internet innehåller dessa förfrågningar din enhets IP-adress.
+
 ## Google Mobile Ads
 
 Vissa av våra applikationer använder Google Mobile Ads SDK för monetarisering. För att förbättra AdMobs prestanda kan Google Mobile Ads SDK samla in viss information från appar, inklusive:

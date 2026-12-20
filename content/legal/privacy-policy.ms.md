@@ -71,6 +71,12 @@ Anda boleh memuat turun fail peribadi anda dengan mudah daripada akaun Google Dr
 
 Penggunaan dan pengendalian data kami yang diperoleh daripada API Google mematuhi [Dasar Data Pengguna Perkhidmatan API Google](https://developers.google.com/terms/api-services-user-data-policy), termasuk keperluan Penggunaan Terhad.
 
+## Carian Teg Audio (AcoustID dan MusicBrainz)
+
+Sesetengah aplikasi kami boleh mencari teg audio sesebuah lagu (seperti tajuk, artis dan album) apabila anda menggunakan carian teg audio dalam editor teg. Untuk mengenal pasti lagu, aplikasi mengira cap jari audio fail pada peranti anda, iaitu ringkasan padat tentang bunyi muzik yang tidak boleh digunakan untuk memulihkan audio, dan menghantar cap jari serta tempoh fail kepada perkhidmatan [AcoustID](https://acoustid.org). Kemudian aplikasi memuatkan butiran rakaman yang dikenal pasti daripada [MusicBrainz](https://musicbrainz.org). Jika lagu tidak dikenal pasti, aplikasi membuat carian dalam [MusicBrainz](https://musicbrainz.org) menggunakan tajuk, artis dan album daripada teg fail atau nama failnya.
+
+Fail audio dan maklumat peribadi anda tidak dihantar kepada perkhidmatan ini. Seperti mana-mana permintaan internet, permintaan ini mengandungi alamat IP peranti anda.
+
 ## Iklan Mudah Alih Google
 
 Sesetengah aplikasi kami menggunakan Google Mobile Ads SDK untuk pengewangan. Untuk meningkatkan prestasi AdMob, Google Mobile Ads SDK boleh mengumpul maklumat tertentu daripada aplikasi, termasuk:

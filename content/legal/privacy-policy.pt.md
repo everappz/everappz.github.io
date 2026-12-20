@@ -71,6 +71,12 @@ Pode transferir convenientemente os seus ficheiros pessoais da conta Google Driv
 
 A nossa utilização e tratamento de dados obtidos das APIs do Google estão em conformidade com a [Política de Dados de Utilizador dos Serviços da API do Google](https://developers.google.com/terms/api-services-user-data-policy), incluindo os requisitos de Utilização Limitada.
 
+## Pesquisa de Tags de Áudio (AcoustID e MusicBrainz)
+
+Alguns dos nossos aplicativos podem encontrar as tags de áudio de uma música (como título, artista e álbum) quando você usa a pesquisa de tags de áudio no editor de tags. Para identificar a música, o aplicativo calcula no seu dispositivo uma impressão digital de áudio do arquivo, um resumo compacto de como a música soa a partir do qual o áudio não pode ser recuperado, e envia a impressão digital e a duração do arquivo para o serviço [AcoustID](https://acoustid.org). Em seguida, o aplicativo carrega os detalhes das gravações identificadas a partir do [MusicBrainz](https://musicbrainz.org). Se a música não for identificada, o aplicativo pesquisa no [MusicBrainz](https://musicbrainz.org) usando o título, o artista e o álbum das tags do arquivo ou o nome do arquivo.
+
+O arquivo de áudio e suas informações pessoais não são enviados para esses serviços. Como qualquer solicitação pela internet, essas solicitações incluem o endereço IP do seu dispositivo.
+
 ## Anúncios Móveis do Google
 
 Algumas das nossas aplicações utilizam o Google Mobile Ads SDK para monetização. Para melhorar o desempenho do AdMob, o Google Mobile Ads SDK pode recolher determinadas informações das apps, incluindo:

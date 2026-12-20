@@ -71,6 +71,12 @@ Môžete pohodlne sťahovať svoje osobné súbory z pripojeného účtu Google 
 
 Naše používanie a nakladanie s údajmi získanými z rozhrania Google API je v súlade so [Zásadami používateľských údajov služieb Google API](https://developers.google.com/terms/api-services-user-data-policy) vrátane požiadaviek na obmedzené použitie.
 
+## Vyhľadávanie zvukových značiek (AcoustID a MusicBrainz)
+
+Niektoré z našich aplikácií dokážu nájsť zvukové značky skladby (napríklad názov, interpreta a album), keď v editore značiek použijete vyhľadávanie zvukových značiek. Aby aplikácia skladbu rozpoznala, vypočíta vo vašom zariadení zvukový odtlačok súboru, teda kompaktný opis toho, ako hudba znie, z ktorého nemožno zvuk obnoviť, a odošle odtlačok a dĺžku súboru službe [AcoustID](https://acoustid.org). Potom aplikácia načíta podrobnosti o rozpoznaných nahrávkach zo služby [MusicBrainz](https://musicbrainz.org). Ak skladba rozpoznaná nie je, aplikácia vyhľadáva v službe [MusicBrainz](https://musicbrainz.org) podľa názvu, interpreta a albumu zo značiek súboru alebo podľa názvu súboru.
+
+Zvukový súbor ani vaše osobné údaje sa týmto službám neodosielajú. Ako každá požiadavka cez internet, aj tieto požiadavky obsahujú IP adresu vášho zariadenia.
+
 ## Mobilné reklamy Google
 
 Niektoré z našich aplikácií používajú Google Mobile Ads SDK na monetizáciu. Na zlepšenie výkonu AdMob môže Google Mobile Ads SDK zhromažďovať určité informácie z aplikácií vrátane:

@@ -71,6 +71,12 @@ Puede descargar cómodamente sus archivos personales de la cuenta de Google Driv
 
 Nuestro uso y tratamiento de los datos obtenidos de las API de Google cumplen con la [Política de datos de usuario de los servicios de la API de Google](https://developers.google.com/terms/api-services-user-data-policy), incluidos los requisitos de uso limitado.
 
+## Búsqueda de etiquetas de audio (AcoustID y MusicBrainz)
+
+Algunas de nuestras aplicaciones pueden encontrar las etiquetas de audio de una canción (como el título, el artista y el álbum) cuando utiliza la búsqueda de etiquetas de audio en el editor de etiquetas. Para identificar la canción, la aplicación calcula en su dispositivo una huella de audio del archivo, un resumen compacto de cómo suena la música a partir del cual no se puede recuperar el audio, y envía la huella y la duración del archivo al servicio [AcoustID](https://acoustid.org). Después, la aplicación carga los detalles de las grabaciones identificadas desde [MusicBrainz](https://musicbrainz.org). Si la canción no se identifica, la aplicación busca en [MusicBrainz](https://musicbrainz.org) con el título, el artista y el álbum de las etiquetas del archivo o con el nombre del archivo.
+
+El archivo de audio y su información personal no se envían a estos servicios. Como cualquier solicitud por internet, estas solicitudes incluyen la dirección IP de su dispositivo.
+
 ## Anuncios móviles de Google
 
 Algunas de nuestras aplicaciones utilizan Google Mobile Ads SDK para la monetización. Para mejorar el rendimiento de AdMob, el Google Mobile Ads SDK puede recopilar cierta información de las aplicaciones, incluyendo:

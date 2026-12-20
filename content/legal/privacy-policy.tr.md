@@ -71,6 +71,12 @@ Bağlı Google Drive hesabınızdan kişisel dosyalarınızı cihazınıza kolay
 
 Google API'lerinden elde edilen verilerin kullanımımız ve işlenmemiz, Sınırlı Kullanım gereksinimleri dahil olmak üzere [Google API Hizmetleri Kullanıcı Verileri Politikası](https://developers.google.com/terms/api-services-user-data-policy) ile uyumludur.
 
+## Ses Etiketi Arama (AcoustID ve MusicBrainz)
+
+Bazı uygulamalarımız, etiket düzenleyicide ses etiketi aramasını kullandığınızda bir şarkının ses etiketlerini (başlık, sanatçı ve albüm gibi) bulabilir. Şarkıyı tanımak için uygulama, cihazınızda dosyanın ses parmak izini, yani müziğin nasıl duyulduğunun sesin geri elde edilemeyeceği kısa bir özetini hesaplar ve parmak izini ve dosyanın süresini [AcoustID](https://acoustid.org) hizmetine gönderir. Ardından uygulama, tanınan kayıtların ayrıntılarını [MusicBrainz](https://musicbrainz.org) üzerinden yükler. Şarkı tanınmazsa uygulama, dosyanın etiketlerindeki başlık, sanatçı ve albümü ya da dosya adını kullanarak [MusicBrainz](https://musicbrainz.org) üzerinde arama yapar.
+
+Ses dosyası ve kişisel bilgileriniz bu hizmetlere gönderilmez. Her internet isteğinde olduğu gibi, bu istekler de cihazınızın IP adresini içerir.
+
 ## Google Mobil Reklamlar
 
 Uygulamalarımızdan bazıları gelir elde etmek için Google Mobile Ads SDK kullanmaktadır. AdMob'un performansını iyileştirmek için Google Mobile Ads SDK, uygulamalardan aşağıdakiler dahil belirli bilgileri toplayabilir:

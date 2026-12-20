@@ -71,6 +71,12 @@ EVERAPPZ SL 在 Facebook、Instagram、YouTube、Twitter、TikTok、LinkedIn、R
 
 我們對從 Google API 取得的資料的使用和處理符合 [Google API 服務使用者資料政策](https://developers.google.com/terms/api-services-user-data-policy)，包括有限使用要求。
 
+## 音訊標籤搜尋（AcoustID 與 MusicBrainz）
+
+當您在標籤編輯器中使用音訊標籤搜尋時，我們的部分 App 可以找到歌曲的音訊標籤（例如標題、演出者和專輯）。為了辨識歌曲，App 會在您的裝置上計算檔案的音訊指紋（一種描述音樂聽起來如何的精簡摘要，無法用來還原音訊），並將指紋和檔案長度傳送到 [AcoustID](https://acoustid.org) 服務。接著，App 會從 [MusicBrainz](https://musicbrainz.org) 載入已辨識錄音的詳細資料。如果無法辨識歌曲，App 會使用檔案標籤中的標題、演出者和專輯或檔案名稱在 [MusicBrainz](https://musicbrainz.org) 中搜尋。
+
+音訊檔案和您的個人資訊不會傳送到這些服務。如同任何網際網路要求，這些要求會包含您裝置的 IP 位址。
+
 ## Google 行動廣告
 
 我們的一些應用程式使用 Google Mobile Ads SDK 進行變現。為了提高 AdMob 的效能，Google Mobile Ads SDK 可能從應用程式中收集某些資訊，包括：

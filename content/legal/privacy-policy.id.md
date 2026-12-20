@@ -71,6 +71,12 @@ Anda dapat dengan mudah mengunduh file pribadi Anda dari akun Google Drive yang 
 
 Penggunaan dan penanganan data kami yang diperoleh dari Google API sesuai dengan [Kebijakan Data Pengguna Layanan Google API](https://developers.google.com/terms/api-services-user-data-policy), termasuk persyaratan Penggunaan Terbatas.
 
+## Pencarian Tag Audio (AcoustID dan MusicBrainz)
+
+Beberapa aplikasi kami dapat menemukan tag audio sebuah lagu (seperti judul, artis, dan album) saat Anda menggunakan pencarian tag audio di editor tag. Untuk mengenali lagu, aplikasi menghitung sidik jari audio dari file di perangkat Anda, yaitu ringkasan ringkas tentang bunyi musik yang tidak dapat digunakan untuk memulihkan audionya, lalu mengirimkan sidik jari dan durasi file ke layanan [AcoustID](https://acoustid.org). Setelah itu, aplikasi memuat detail rekaman yang dikenali dari [MusicBrainz](https://musicbrainz.org). Jika lagu tidak dikenali, aplikasi mencari di [MusicBrainz](https://musicbrainz.org) menggunakan judul, artis, dan album dari tag file atau nama filenya.
+
+File audio dan informasi pribadi Anda tidak dikirim ke layanan ini. Seperti permintaan internet lainnya, permintaan ini menyertakan alamat IP perangkat Anda.
+
 ## Iklan Seluler Google
 
 Beberapa aplikasi kami menggunakan Google Mobile Ads SDK untuk monetisasi. Untuk meningkatkan kinerja AdMob, Google Mobile Ads SDK dapat mengumpulkan informasi tertentu dari aplikasi, termasuk:

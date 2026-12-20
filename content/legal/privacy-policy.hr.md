@@ -71,6 +71,12 @@ Možete jednostavno preuzeti svoje osobne datoteke s povezanog Google Drive rač
 
 Naše korištenje i rukovanje podacima dobivenim iz Google API-ja u skladu je s [Pravilima o korisničkim podacima Google API usluga](https://developers.google.com/terms/api-services-user-data-policy), uključujući zahtjeve ograničene uporabe.
 
+## Pretraživanje audio oznaka (AcoustID i MusicBrainz)
+
+Neke naše aplikacije mogu pronaći audio oznake pjesme (kao što su naslov, izvođač i album) kada u uređivaču oznaka koristite pretraživanje audio oznaka. Kako bi prepoznala pjesmu, aplikacija na vašem uređaju izračunava zvučni otisak datoteke, sažet opis zvuka glazbe iz kojeg se zvuk ne može vratiti, te šalje otisak i trajanje datoteke usluzi [AcoustID](https://acoustid.org). Aplikacija zatim učitava pojedinosti o prepoznatim snimkama s usluge [MusicBrainz](https://musicbrainz.org). Ako pjesma nije prepoznata, aplikacija pretražuje [MusicBrainz](https://musicbrainz.org) prema naslovu, izvođaču i albumu iz oznaka datoteke ili prema nazivu datoteke.
+
+Audio datoteka i vaši osobni podaci ne šalju se tim uslugama. Kao i svaki zahtjev putem interneta, ti zahtjevi sadrže IP adresu vašeg uređaja.
+
 ## Google mobilni oglasi
 
 Neke od naših aplikacija koriste Google Mobile Ads SDK za monetizaciju. Kako bi poboljšao performanse AdMoba, Google Mobile Ads SDK može prikupljati određene informacije iz aplikacija, uključujući:

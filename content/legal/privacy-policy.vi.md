@@ -71,6 +71,12 @@ Bạn có thể dễ dàng tải xuống các tệp cá nhân từ tài khoản 
 
 Việc sử dụng và xử lý dữ liệu của chúng tôi thu được từ các API của Google tuân thủ [Chính sách Dữ liệu Người dùng Dịch vụ Google API](https://developers.google.com/terms/api-services-user-data-policy), bao gồm các yêu cầu Sử dụng Hạn chế.
 
+## Tìm kiếm thẻ âm thanh (AcoustID và MusicBrainz)
+
+Một số ứng dụng của chúng tôi có thể tìm thẻ âm thanh của một bài hát (như tiêu đề, nghệ sĩ và album) khi bạn sử dụng tính năng tìm kiếm thẻ âm thanh trong trình chỉnh sửa thẻ. Để nhận dạng bài hát, ứng dụng tính toán dấu vân tay âm thanh của tệp ngay trên thiết bị của bạn, là bản tóm tắt ngắn gọn về cách bản nhạc phát ra âm thanh và không thể dùng để khôi phục lại âm thanh, rồi gửi dấu vân tay và thời lượng của tệp đến dịch vụ [AcoustID](https://acoustid.org). Sau đó, ứng dụng tải thông tin chi tiết về các bản ghi âm đã nhận dạng từ [MusicBrainz](https://musicbrainz.org). Nếu không nhận dạng được bài hát, ứng dụng tìm kiếm trên [MusicBrainz](https://musicbrainz.org) bằng tiêu đề, nghệ sĩ và album từ thẻ của tệp hoặc tên tệp.
+
+Tệp âm thanh và thông tin cá nhân của bạn không được gửi đến các dịch vụ này. Giống như mọi yêu cầu qua internet, các yêu cầu này có chứa địa chỉ IP của thiết bị của bạn.
+
 ## Quảng cáo Di động Google
 
 Một số ứng dụng của chúng tôi sử dụng Google Mobile Ads SDK để kiếm tiền. Để cải thiện hiệu suất của AdMob, Google Mobile Ads SDK có thể thu thập một số thông tin nhất định từ ứng dụng, bao gồm:

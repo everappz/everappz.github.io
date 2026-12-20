@@ -71,6 +71,12 @@ Puteți descărca convenabil fișierele personale din contul Google Drive conect
 
 Utilizarea și gestionarea datelor obținute din API-urile Google sunt conforme cu [Politica de date ale utilizatorilor serviciilor Google API](https://developers.google.com/terms/api-services-user-data-policy), inclusiv cerințele de utilizare limitată.
 
+## Căutarea etichetelor audio (AcoustID și MusicBrainz)
+
+Unele dintre aplicațiile noastre pot găsi etichetele audio ale unei melodii (cum ar fi titlul, artistul și albumul) atunci când folosiți căutarea etichetelor audio în editorul de etichete. Pentru a identifica melodia, aplicația calculează pe dispozitivul dvs. o amprentă audio a fișierului, un rezumat compact al modului în care sună muzica, din care sunetul nu poate fi refăcut, și trimite amprenta și durata fișierului către serviciul [AcoustID](https://acoustid.org). Apoi, aplicația încarcă detaliile înregistrărilor identificate de la [MusicBrainz](https://musicbrainz.org). Dacă melodia nu este identificată, aplicația caută în [MusicBrainz](https://musicbrainz.org) folosind titlul, artistul și albumul din etichetele fișierului sau numele fișierului.
+
+Fișierul audio și informațiile dvs. personale nu sunt trimise către aceste servicii. Ca orice solicitare prin internet, aceste solicitări includ adresa IP a dispozitivului dvs.
+
 ## Reclame mobile Google
 
 Unele dintre aplicațiile noastre utilizează Google Mobile Ads SDK pentru monetizare. Pentru a îmbunătăți performanța AdMob, Google Mobile Ads SDK poate colecta anumite informații din aplicații, inclusiv:

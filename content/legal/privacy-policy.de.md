@@ -71,6 +71,12 @@ Sie können Ihre persönlichen Dateien bequem vom verbundenen Google Drive-Konto
 
 Unsere Nutzung und Handhabung von Daten, die von Google APIs bezogen werden, entspricht der [Google API Services-Nutzerdatenrichtlinie](https://developers.google.com/terms/api-services-user-data-policy), einschließlich der Anforderungen zur eingeschränkten Nutzung.
 
+## Suche nach Audio-Tags (AcoustID und MusicBrainz)
+
+Einige unserer Apps können die Audio-Tags eines Songs (z. B. Titel, Interpret und Album) finden, wenn Sie im Tag-Editor die Suche nach Audio-Tags verwenden. Um den Song zu erkennen, berechnet die App auf Ihrem Gerät einen Audio-Fingerabdruck der Datei, eine kompakte Zusammenfassung des Klangs der Musik, aus der sich das Audio nicht wiederherstellen lässt, und sendet den Fingerabdruck und die Dauer der Datei an den Dienst [AcoustID](https://acoustid.org). Anschließend lädt die App die Details der erkannten Aufnahmen von [MusicBrainz](https://musicbrainz.org). Wird der Song nicht erkannt, sucht die App in [MusicBrainz](https://musicbrainz.org) anhand von Titel, Interpret und Album aus den Tags der Datei oder anhand des Dateinamens.
+
+Die Audiodatei und Ihre persönlichen Daten werden nicht an diese Dienste gesendet. Wie jede Anfrage im Internet enthalten diese Anfragen die IP-Adresse Ihres Geräts.
+
 ## Google Mobile Ads
 
 Einige unserer Anwendungen verwenden das Google Mobile Ads SDK zur Monetarisierung. Um die Leistung von AdMob zu verbessern, kann das Google Mobile Ads SDK bestimmte Informationen von Apps sammeln, darunter:

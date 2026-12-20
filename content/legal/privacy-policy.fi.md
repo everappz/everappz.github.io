@@ -71,6 +71,12 @@ Voit kätevästi ladata henkilökohtaiset tiedostosi yhdistetystä Google Drive 
 
 Googlen rajapinnoista saatujen tietojen käyttömme ja käsittelymme noudattaa [Google API -palveluiden käyttäjätietokäytäntöä](https://developers.google.com/terms/api-services-user-data-policy), mukaan lukien rajoitetun käytön vaatimukset.
 
+## Äänitunnisteiden haku (AcoustID ja MusicBrainz)
+
+Jotkin sovelluksistamme voivat löytää kappaleen äänitunnisteet (kuten nimen, esittäjän ja albumin), kun käytät tunnistemuokkaimen äänitunnisteiden hakua. Tunnistaakseen kappaleen sovellus laskee laitteellasi tiedostosta äänisormenjäljen, eli tiiviin yhteenvedon musiikin äänestä, josta ääntä ei voi palauttaa, ja lähettää sormenjäljen ja tiedoston keston [AcoustID](https://acoustid.org)-palveluun. Sen jälkeen sovellus lataa tunnistettujen äänitteiden tiedot [MusicBrainz](https://musicbrainz.org)-palvelusta. Jos kappaletta ei tunnisteta, sovellus hakee [MusicBrainz](https://musicbrainz.org)-palvelusta tiedoston tunnisteiden nimen, esittäjän ja albumin tai tiedostonimen perusteella.
+
+Äänitiedostoa ja henkilötietojasi ei lähetetä näihin palveluihin. Kuten kaikki internetin kautta tehtävät pyynnöt, nämä pyynnöt sisältävät laitteesi IP-osoitteen.
+
 ## Googlen mobiilimainokset
 
 Jotkut sovelluksistamme käyttävät Google Mobile Ads SDK:ta rahaksi muuttamiseen. AdMobin suorituskyvyn parantamiseksi Google Mobile Ads SDK voi kerätä tiettyjä tietoja sovelluksista, mukaan lukien:

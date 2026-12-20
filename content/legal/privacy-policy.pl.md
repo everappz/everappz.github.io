@@ -71,6 +71,12 @@ Możesz wygodnie pobierać swoje osobiste pliki z połączonego konta Google Dri
 
 Nasze korzystanie z danych uzyskanych z interfejsów API Google i ich obsługa są zgodne z [Polityką danych użytkowników usług Google API](https://developers.google.com/terms/api-services-user-data-policy), w tym z wymaganiami dotyczącymi ograniczonego użycia.
 
+## Wyszukiwanie tagów audio (AcoustID i MusicBrainz)
+
+Niektóre z naszych aplikacji mogą znaleźć tagi audio utworu (takie jak tytuł, wykonawca i album), gdy korzystasz z wyszukiwania tagów audio w edytorze tagów. Aby rozpoznać utwór, aplikacja oblicza na Twoim urządzeniu odcisk audio pliku, czyli zwięzłe podsumowanie brzmienia muzyki, z którego nie da się odtworzyć dźwięku, i wysyła odcisk oraz długość pliku do usługi [AcoustID](https://acoustid.org). Następnie aplikacja pobiera szczegóły rozpoznanych nagrań z [MusicBrainz](https://musicbrainz.org). Jeśli utwór nie zostanie rozpoznany, aplikacja wyszukuje w [MusicBrainz](https://musicbrainz.org) na podstawie tytułu, wykonawcy i albumu z tagów pliku lub nazwy pliku.
+
+Plik audio i Twoje dane osobowe nie są wysyłane do tych usług. Jak każde żądanie wysyłane przez internet, te żądania zawierają adres IP Twojego urządzenia.
+
 ## Reklamy mobilne Google
 
 Niektóre z naszych aplikacji korzystają z Google Mobile Ads SDK do monetyzacji. Aby poprawić wydajność AdMob, Google Mobile Ads SDK może zbierać określone informacje z aplikacji, w tym:

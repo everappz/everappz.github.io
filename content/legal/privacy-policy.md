@@ -73,6 +73,12 @@ You can conveniently download your personal files from the connected Google Driv
 
 Our use and handling of data obtained from Google APIs comply with [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
+## Audio Tag Search (AcoustID and MusicBrainz)
+
+Some of our applications can find the audio tags of a song (such as the title, artist and album) when you use the audio tag search in the tag editor. To identify the song, the app calculates an audio fingerprint of the file on your device, a compact summary of how the music sounds from which the audio cannot be restored, and sends the fingerprint and the duration of the file to the [AcoustID](https://acoustid.org) service. The app then loads the details of the identified recordings from [MusicBrainz](https://musicbrainz.org). If the song is not identified, the app searches [MusicBrainz](https://musicbrainz.org) using the title, artist and album from the file's tags or its file name.
+
+The audio file and your personal information are not sent to these services. As with any internet request, these requests include the IP address of your device.
+
 ## Google Mobile Ads
 
 Some of our applications use Google Mobile Ads SDK for monetization. To improve the performance of AdMob, the Google Mobile Ads SDK may collect certain information from apps, including:

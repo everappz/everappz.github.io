@@ -71,6 +71,12 @@ U kunt uw persoonlijke bestanden gemakkelijk downloaden van het verbonden Google
 
 Ons gebruik en onze behandeling van gegevens verkregen via Google API's voldoen aan het [Google API Services-gebruikersgegevensbeleid](https://developers.google.com/terms/api-services-user-data-policy), inclusief de vereisten voor beperkt gebruik.
 
+## Zoeken naar audiotags (AcoustID en MusicBrainz)
+
+Sommige van onze apps kunnen de audiotags van een nummer vinden (zoals de titel, artiest en het album) wanneer je in de tag-editor de zoekfunctie voor audiotags gebruikt. Om het nummer te herkennen, berekent de app op je apparaat een audiovingerafdruk van het bestand, een compacte samenvatting van hoe de muziek klinkt waaruit de audio niet kan worden hersteld, en stuurt de vingerafdruk en de duur van het bestand naar de dienst [AcoustID](https://acoustid.org). Daarna laadt de app de gegevens van de herkende opnames van [MusicBrainz](https://musicbrainz.org). Als het nummer niet wordt herkend, zoekt de app in [MusicBrainz](https://musicbrainz.org) met de titel, artiest en het album uit de tags van het bestand of met de bestandsnaam.
+
+Het audiobestand en je persoonlijke gegevens worden niet naar deze diensten verzonden. Zoals bij elk verzoek via internet bevatten deze verzoeken het IP-adres van je apparaat.
+
 ## Google Mobile Ads
 
 Sommige van onze applicaties gebruiken de Google Mobile Ads SDK voor monetisatie. Om de prestaties van AdMob te verbeteren, kan de Google Mobile Ads SDK bepaalde informatie uit apps verzamelen, waaronder:

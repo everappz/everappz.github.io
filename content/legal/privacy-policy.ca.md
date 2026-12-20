@@ -71,6 +71,12 @@ Podeu descarregar còmodament els vostres fitxers personals del compte de Google
 
 El nostre ús i tractament de les dades obtingudes de les API de Google compleixen amb la [Política de dades d'usuari dels serveis de l'API de Google](https://developers.google.com/terms/api-services-user-data-policy), incloent-hi els requisits d'ús limitat.
 
+## Cerca d'etiquetes d'àudio (AcoustID i MusicBrainz)
+
+Algunes de les nostres aplicacions poden trobar les etiquetes d'àudio d'una cançó (com el títol, l'artista i l'àlbum) quan feu servir la cerca d'etiquetes d'àudio a l'editor d'etiquetes. Per identificar la cançó, l'aplicació calcula al vostre dispositiu una empremta d'àudio del fitxer, un resum compacte de com sona la música a partir del qual no es pot recuperar l'àudio, i envia l'empremta i la durada del fitxer al servei [AcoustID](https://acoustid.org). Després, l'aplicació carrega els detalls dels enregistraments identificats des de [MusicBrainz](https://musicbrainz.org). Si la cançó no s'identifica, l'aplicació cerca a [MusicBrainz](https://musicbrainz.org) amb el títol, l'artista i l'àlbum de les etiquetes del fitxer o amb el nom del fitxer.
+
+El fitxer d'àudio i la vostra informació personal no s'envien a aquests serveis. Com qualsevol sol·licitud a internet, aquestes sol·licituds inclouen l'adreça IP del vostre dispositiu.
+
 ## Anuncis mòbils de Google
 
 Algunes de les nostres aplicacions utilitzen Google Mobile Ads SDK per a la monetització. Per millorar el rendiment d'AdMob, el Google Mobile Ads SDK pot recopilar certa informació de les aplicacions, incloent-hi:

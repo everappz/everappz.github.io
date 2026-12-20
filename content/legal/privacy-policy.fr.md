@@ -71,6 +71,12 @@ Vous pouvez facilement télécharger vos fichiers personnels depuis le compte Go
 
 Notre utilisation et notre traitement des données obtenues à partir des API Google sont conformes à la [Politique de données utilisateur des services API Google](https://developers.google.com/terms/api-services-user-data-policy), y compris les exigences d'utilisation limitée.
 
+## Recherche de tags audio (AcoustID et MusicBrainz)
+
+Certaines de nos applications peuvent trouver les tags audio d'un morceau (comme le titre, l'artiste et l'album) lorsque vous utilisez la recherche de tags audio dans l'éditeur de tags. Pour identifier le morceau, l'application calcule sur votre appareil une empreinte audio du fichier, un résumé compact du son de la musique à partir duquel l'audio ne peut pas être reconstitué, et envoie l'empreinte et la durée du fichier au service [AcoustID](https://acoustid.org). L'application charge ensuite les détails des enregistrements identifiés depuis [MusicBrainz](https://musicbrainz.org). Si le morceau n'est pas identifié, l'application effectue une recherche dans [MusicBrainz](https://musicbrainz.org) avec le titre, l'artiste et l'album des tags du fichier ou avec le nom du fichier.
+
+Le fichier audio et vos informations personnelles ne sont pas envoyés à ces services. Comme toute requête sur internet, ces requêtes incluent l'adresse IP de votre appareil.
+
 ## Publicités mobiles Google
 
 Certaines de nos applications utilisent le Google Mobile Ads SDK pour la monétisation. Pour améliorer les performances d'AdMob, le Google Mobile Ads SDK peut collecter certaines informations à partir des applications, notamment :

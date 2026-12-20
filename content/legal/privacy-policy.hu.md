@@ -71,6 +71,12 @@ Kényelmesen letöltheti személyes fájljait a csatlakoztatott Google Drive-fi�
 
 A Google API-kból szerzett adatok felhasználása és kezelése megfelel a [Google API szolgáltatások felhasználói adatokra vonatkozó irányelvének](https://developers.google.com/terms/api-services-user-data-policy), beleértve a korlátozott felhasználásra vonatkozó követelményeket.
 
+## Hangcímkék keresése (AcoustID és MusicBrainz)
+
+Egyes alkalmazásaink megtalálhatják egy dal hangcímkéit (például a címet, az előadót és az albumot), amikor a címkeszerkesztőben a hangcímkék keresését használja. A dal felismeréséhez az alkalmazás az Ön eszközén kiszámítja a fájl hang-ujjlenyomatát, vagyis a zene hangzásának tömör összefoglalóját, amelyből a hang nem állítható vissza, majd elküldi az ujjlenyomatot és a fájl hosszát az [AcoustID](https://acoustid.org) szolgáltatásnak. Ezután az alkalmazás a felismert felvételek adatait a [MusicBrainz](https://musicbrainz.org) szolgáltatásból tölti be. Ha a dalt nem sikerül felismerni, az alkalmazás a fájl címkéiben szereplő cím, előadó és album, illetve a fájlnév alapján keres a [MusicBrainz](https://musicbrainz.org) szolgáltatásban.
+
+A hangfájlt és az Ön személyes adatait nem küldjük el ezeknek a szolgáltatásoknak. Mint minden internetes kérés, ezek a kérések is tartalmazzák az eszköz IP-címét.
+
 ## Google mobilhirdetések
 
 Egyes alkalmazásaink a Google Mobile Ads SDK-t használják a monetizációhoz. Az AdMob teljesítményének javítása érdekében a Google Mobile Ads SDK bizonyos információkat gyűjthet az alkalmazásokból, többek között:

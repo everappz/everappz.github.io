@@ -71,6 +71,12 @@ Du kan nemt downloade dine personlige filer fra den forbundne Google Drive-konto
 
 Vores brug og håndtering af data indhentet fra Google API'er overholder [Google API Services brugerdata-politik](https://developers.google.com/terms/api-services-user-data-policy), herunder kravene til begrænset brug.
 
+## Søgning efter lydtags (AcoustID og MusicBrainz)
+
+Nogle af vores apps kan finde lydtags for en sang (såsom titel, kunstner og album), når du bruger søgningen efter lydtags i tag-editoren. For at identificere sangen beregner appen et lydfingeraftryk af filen på din enhed, et kompakt sammendrag af, hvordan musikken lyder, som lyden ikke kan genskabes ud fra, og sender fingeraftrykket og filens varighed til tjenesten [AcoustID](https://acoustid.org). Derefter henter appen oplysningerne om de identificerede optagelser fra [MusicBrainz](https://musicbrainz.org). Hvis sangen ikke identificeres, søger appen i [MusicBrainz](https://musicbrainz.org) med titel, kunstner og album fra filens tags eller filnavnet.
+
+Lydfilen og dine personlige oplysninger sendes ikke til disse tjenester. Som ved enhver forespørgsel på internettet indeholder disse forespørgsler din enheds IP-adresse.
+
 ## Google Mobile Ads
 
 Nogle af vores applikationer bruger Google Mobile Ads SDK til monetisering. For at forbedre AdMobs ydeevne kan Google Mobile Ads SDK indsamle visse oplysninger fra apps, herunder:
