@@ -108,5 +108,15 @@
     "content": "The best",
     "date": "2026-12-02T09:58:56-07:00",
     "version": "7.8"
+  },
+  {
+    "country": "ae",
+    "id": "14903309875",
+    "author": "walkertexasgaucho",
+    "rating": 4,
+    "title": "only one request: please make search icon static instead of scrolling out of view with the music",
+    "content": "Great audio player. Has replaced my apple music 100%. My only request for the UI please make so the search icon doesn’t scroll with the music list. I have over 1000 tracks and sometimes Il try to find a track and scroll only to decide to search for it bit because the search icon scrolls with the music you have to scroll all the way back up. Its annoying because i dont keep my music sorted alphabetically and i am always adding new tracks so i prefer to keep the new music at the top of the list, so having the search icon always available would be super convinient. Just that and it would be 5 star for me",
+    "date": "2026-12-12T11:52:41.000Z",
+    "version": null
   }
 ]

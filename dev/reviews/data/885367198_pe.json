@@ -388,5 +388,15 @@
     "content": "En la lista que escojo para reproducción automática no pasa la siguiente canción. Hay veces reproduce la misma canción. reproduzco mis canciones mp3 con la nube de Google Drive.",
     "date": "2026-10-24T15:28:08-07:00",
     "version": "9.0"
+  },
+  {
+    "country": "pe",
+    "id": "14904817817",
+    "author": "Albenci",
+    "rating": 3,
+    "title": "Esta que se cierra solo",
+    "content": "Despues de un rato de escuchar por Bluetooth se cierra solo y también repite a veces la misma canción no pasa a la siguiente canción.",
+    "date": "2026-12-12T19:06:48.000Z",
+    "version": null
   }
 ]

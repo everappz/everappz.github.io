@@ -678,5 +678,15 @@
     "content": "I literally bought the app so I could import playlists and songs from my NAS to my phone. Used to work kind of except the playlists would forever be syncing and not working. Tonight I try importing 3 songs direct. App says songs imported then nowhere to be found. Settings are far too complicated as is layout. Not for me. Deleting",
     "date": "2026-10-28T14:26:06-07:00",
     "version": "9.0"
+  },
+  {
+    "country": "gb",
+    "id": "7302085574",
+    "author": "arthurvasey",
+    "rating": 3,
+    "title": "Doesn’t work properly outside of my own network and crashes after so long!",
+    "content": "I can get it to work for a while inside my network - but it kicks me out after so long! Also, it won’t let me play anything unless I am connected to my own wi-fi network - if I connect to any other network or even my own data, it won’t play anything - says it’s not connected when it is! Can’t download tracks for offline listening as the iPad and iPhone has limited storage - I want to be able to play all my music - not just a handful of songs - on a long journey! I am using it in conjunction with a Western Digital EX2 Ultra NAS device!",
+    "date": "2021-05-05T19:10:57.000Z",
+    "version": null
   }
 ]

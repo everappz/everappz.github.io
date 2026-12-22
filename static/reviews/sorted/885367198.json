@@ -1,5 +1,45 @@
 [
   {
+    "country": "us",
+    "id": "14923284275",
+    "author": "hi929399393939",
+    "rating": 4,
+    "title": "Good but please fix this in a new update",
+    "content": "I love this app it has everything i need but i love music one thing i dislike about this app is that albums that have the same name but different artists are not separated and it’s quite annoying if you fix this it will easily be a 10/10 app",
+    "date": "2026-12-16T23:29:52-07:00",
+    "version": "9.0"
+  },
+  {
+    "country": "nl",
+    "id": "14919943820",
+    "author": "Mark777future",
+    "rating": 4,
+    "title": "Muziek doet het niet.",
+    "content": "Een top app!!! Er zouden meerdere van dit soort apps moeten bestaan. Er is één klein probleempje. Ik kan niet naar mijn muziek luisteren want de muziek nummers in mijn playlist doen het niet. Verder… mijn complimenten voor deze app!!!",
+    "date": "2026-12-16T12:28:22.000Z",
+    "version": null
+  },
+  {
+    "country": "tr",
+    "id": "14919491177",
+    "author": "John H Colonoscopy",
+    "rating": 1,
+    "title": "Garbage",
+    "content": "I hope this app gets removed from the app store, it offers minimal features, the UI is very basic, but still it has the audacity to fill the app to the brim with ads. And if you want more than 10 albums, you have to pay these people. There is virtually no reason to give these guys money over simply just getting apple music or something. Horrible. Truly.",
+    "date": "2026-12-16T09:55:19.000Z",
+    "version": null
+  },
+  {
+    "country": "pe",
+    "id": "14904817817",
+    "author": "Albenci",
+    "rating": 3,
+    "title": "Esta que se cierra solo",
+    "content": "Despues de un rato de escuchar por Bluetooth se cierra solo y también repite a veces la misma canción no pasa a la siguiente canción.",
+    "date": "2026-12-12T19:06:48.000Z",
+    "version": null
+  },
+  {
     "country": "tw",
     "id": "14892135674",
     "author": "L.K-C",
@@ -28,6 +68,16 @@
     "content": "Der Musikplayer lädt Musik die ich auf meinem iPhone in der Apple Music App gespeichert habe. \nAber auch Podcasts und ich kann die dann nicht mehr löschen. \nPodcasts sind keine Lieder! Ich will diese Unordnung nicht.",
     "date": "2026-12-07T05:41:16.000Z",
     "version": null
+  },
+  {
+    "country": "jp",
+    "id": "14883215162",
+    "author": "藤一----様",
+    "rating": 1,
+    "title": "再生リスト",
+    "content": "作ってるとよく落ちる。色々考えながる作ってて最初からは腹が立つ、よって1",
+    "date": "2026-12-07T05:22:38-07:00",
+    "version": "9.0"
   },
   {
     "country": "nl",
@@ -11860,6 +11910,16 @@
     "version": "5.6"
   },
   {
+    "country": "tw",
+    "id": "10495902081",
+    "author": "李采如",
+    "rating": 4,
+    "title": "很多的應用程式",
+    "content": "非常好，但是最近不知道為什麼不能撥歌了，明明什麼都沒按就突然不能用了",
+    "date": "2023-10-20T15:05:23.000Z",
+    "version": null
+  },
+  {
     "country": "ca",
     "id": "10493737797",
     "author": "Trend.",
@@ -16958,6 +17018,16 @@
     "content": "L'applicazione è ben fatta, ho acquistato la versione Pro.. darò 5 stelle quando uscirà l'applicazione anche per Apple Watch",
     "date": "2021-05-06T02:25:05-07:00",
     "version": "4.6"
+  },
+  {
+    "country": "gb",
+    "id": "7302085574",
+    "author": "arthurvasey",
+    "rating": 3,
+    "title": "Doesn’t work properly outside of my own network and crashes after so long!",
+    "content": "I can get it to work for a while inside my network - but it kicks me out after so long! Also, it won’t let me play anything unless I am connected to my own wi-fi network - if I connect to any other network or even my own data, it won’t play anything - says it’s not connected when it is! Can’t download tracks for offline listening as the iPad and iPhone has limited storage - I want to be able to play all my music - not just a handful of songs - on a long journey! I am using it in conjunction with a Western Digital EX2 Ultra NAS device!",
+    "date": "2021-05-05T19:10:57.000Z",
+    "version": null
   },
   {
     "country": "th",

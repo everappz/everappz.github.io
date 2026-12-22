@@ -1,6 +1,136 @@
 [
   {
     "country": "us",
+    "id": "14936063822",
+    "author": "pridenjoyy",
+    "rating": 5,
+    "title": "App issues",
+    "content": "My album covers are blurry and I’m not liking the new set up. My songs are spaced compared to when they were closer together. Thanks",
+    "date": "2026-12-20T01:53:18-07:00",
+    "version": "7.9"
+  },
+  {
+    "country": "mx",
+    "id": "14935342683",
+    "author": "fmag2707",
+    "rating": 1,
+    "title": "Ya no funciona",
+    "content": "Ya no funciona, antes me guardaba el avance y ahora no.",
+    "date": "2026-12-19T20:57:30-07:00",
+    "version": "7.9"
+  },
+  {
+    "country": "am",
+    "id": "14933799329",
+    "author": "ranchiss",
+    "rating": 5,
+    "title": "Очень классная замена стримингам",
+    "content": "Этот плеер - чудо, особенно во времена усиления цензуры и исчезновения музыки со стриминговых сервисов. А учитывая, что ещё и бесплатно.. Низко кланяюсь перед создателями. Вы - крутые!!",
+    "date": "2026-12-19T19:36:48.000Z",
+    "version": null
+  },
+  {
+    "country": "mx",
+    "id": "14925387299",
+    "author": "Ian lucian",
+    "rating": 5,
+    "title": "Es muy buena aplicación, salvo…",
+    "content": "Realmente la app es muy completa, pero por favor quiten los límites diarios de “exportar playlist” (que son como 5 intentos al día), crear playlist ilimitadas, entre otras, porque considero que son acciones BÁSICAS que deberían estar disponibles para el usurario. De no ser posible por favor regresen los 30 minutos de Premium después de ver anuncios. 🙏🏻",
+    "date": "2026-12-17T10:56:54-07:00",
+    "version": "7.9"
+  },
+  {
+    "country": "us",
+    "id": "14915881373",
+    "author": "SahandRanjbar",
+    "rating": 5,
+    "title": "Best music app ever",
+    "content": "This app is just perfect. Really useful and with no lagging. I completely suggest using Flacbox for everyone who needs a music app. I really appreciate the producer for making an amazing app like this.",
+    "date": "2026-12-15T05:02:04-07:00",
+    "version": "7.9"
+  },
+  {
+    "country": "jp",
+    "id": "14912192374",
+    "author": "たぬきの旦那",
+    "rating": 1,
+    "title": "プレイリストの再生リストがおかしい",
+    "content": "プレイリストに同じ曲を2回以上登録すると、曲順を変更しても上手く反映されない。\n一つ目の位置を決めた後に二つ目の位置を調節すると一つ目の位置が狂ったり両方の位置がおかしくなったりする。\n以前はそんな事なかったのですが。。。\nプレイリストをバッチリ決められずにヤキモキします。",
+    "date": "2026-12-14T14:47:51.000Z",
+    "version": null
+  },
+  {
+    "country": "us",
+    "id": "14912247570",
+    "author": "MusicalFlesh",
+    "rating": 5,
+    "title": "Genuinely one of the best pieces of software I've ever used",
+    "content": "If you are an audio guy or you just wanna download your music and stuff, this is literally exactly what your looking for. There is not a single app on IOS for music that is as good as this one. My mp3 player is practically made useless by this app because this app does everything i could ever want it to ever do. Also its free, and other than the ads (which can be solved by either paying or doing a little research) there is almost zero limits to flacbox. I paid though cause i genuinely just love this app. They push out updates like every other month, not small ones either. Idk how they keep finding things to fix despite me never having a single issue with the app but they keep adding stuff. seriously the only piece of software that is better for music is just AIMP which is only for like windows and only beats it cause unlike flacbox AIMP is open source. But goddamn if you devs are reading this just know you are doing gods work making seriously the best way to listen to music on phone. Though if i had to ask for something. please improve the wifi drive UI a little bit. it works fine but i would like it if it had some QOL features. Thank you everappz and to everyone reading this, just download jt. its the best you'll ever find.",
+    "date": "2026-12-14T07:03:32-07:00",
+    "version": "7.9"
+  },
+  {
+    "country": "us",
+    "id": "14911786746",
+    "author": "Raouldemare",
+    "rating": 5,
+    "title": "The best music player",
+    "content": "After they updated the app to make their sound fx engine have seamless transitions for songs, it has made my music experience amazing. If possible, pay for the full app and support the devs because at this point i think its better than spotify",
+    "date": "2026-12-14T04:50:46-07:00",
+    "version": "7.9"
+  },
+  {
+    "country": "us",
+    "id": "14906599241",
+    "author": "平行理论",
+    "rating": 5,
+    "title": "感谢开发人员，有歌词功能了，虽然我是一个一个复制粘贴歌词，但是我还是献上我的膝盖！",
+    "content": "谢谢",
+    "date": "2026-12-12T22:03:57-07:00",
+    "version": "7.9"
+  },
+  {
+    "country": "ae",
+    "id": "14903309875",
+    "author": "walkertexasgaucho",
+    "rating": 4,
+    "title": "only one request: please make search icon static instead of scrolling out of view with the music",
+    "content": "Great audio player. Has replaced my apple music 100%. My only request for the UI please make so the search icon doesn’t scroll with the music list. I have over 1000 tracks and sometimes Il try to find a track and scroll only to decide to search for it bit because the search icon scrolls with the music you have to scroll all the way back up. Its annoying because i dont keep my music sorted alphabetically and i am always adding new tracks so i prefer to keep the new music at the top of the list, so having the search icon always available would be super convinient. Just that and it would be 5 star for me",
+    "date": "2026-12-12T11:52:41.000Z",
+    "version": null
+  },
+  {
+    "country": "us",
+    "id": "14904374905",
+    "author": "OddOttAllen",
+    "rating": 5,
+    "title": "this newest update changed EVERYTHING",
+    "content": "i've been using this app for well over a year with a lifetime premium subscription and i've loved it. the last.fm integration, the nice interface, and the wireless connection to my PC for file transfer are such nice features to have. but i was never able to really listen to any albums with seamless transitions due to broken gapless playback and that disappointed me. this new update fixes ALL of that and now i have my seamless transitions back!!\n\nthe only thing i wish was fixed was duplicate songs appearing in my library, i don't know why they appear but i only have one file on my phone, not two. but that's genuinely the only thing i have an issue with now.",
+    "date": "2026-12-12T08:55:07-07:00",
+    "version": "7.9"
+  },
+  {
+    "country": "gr",
+    "id": "14902745973",
+    "author": "K0UN",
+    "rating": 5,
+    "title": "Goated",
+    "content": "Best music player along with winamp back in the day.",
+    "date": "2026-12-12T08:22:07.000Z",
+    "version": null
+  },
+  {
+    "country": "es",
+    "id": "14895998659",
+    "author": "MarAlicante7",
+    "rating": 1,
+    "title": "Genera pausa al abrir una canción desde archivos",
+    "content": "Cada vez que abro una canción nueva a los 2 segundos ocurre una pausa y pareciera que el archivo de audio se vuelve a abrir.",
+    "date": "2026-12-10T16:09:10.000Z",
+    "version": null
+  },
+  {
+    "country": "us",
     "id": "14893398049",
     "author": "Ds-snake",
     "rating": 3,

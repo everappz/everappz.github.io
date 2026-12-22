@@ -628,5 +628,25 @@
     "content": "No entiendo porque solo reproduce unas pocas canciones y no toda la biblioteca 😒 tengo más de 1,000 canciones y solo reproduce las mismas 10 en aleatorio!!!!",
     "date": "2026-11-04T20:06:35-07:00",
     "version": "7.8"
+  },
+  {
+    "country": "mx",
+    "id": "14935342683",
+    "author": "fmag2707",
+    "rating": 1,
+    "title": "Ya no funciona",
+    "content": "Ya no funciona, antes me guardaba el avance y ahora no.",
+    "date": "2026-12-19T20:57:30-07:00",
+    "version": "7.9"
+  },
+  {
+    "country": "mx",
+    "id": "14925387299",
+    "author": "Ian lucian",
+    "rating": 5,
+    "title": "Es muy buena aplicación, salvo…",
+    "content": "Realmente la app es muy completa, pero por favor quiten los límites diarios de “exportar playlist” (que son como 5 intentos al día), crear playlist ilimitadas, entre otras, porque considero que son acciones BÁSICAS que deberían estar disponibles para el usurario. De no ser posible por favor regresen los 30 minutos de Premium después de ver anuncios. 🙏🏻",
+    "date": "2026-12-17T10:56:54-07:00",
+    "version": "7.9"
   }
 ]
