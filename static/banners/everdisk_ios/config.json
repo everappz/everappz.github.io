@@ -10,6 +10,7 @@
   "closeUrl": "action://close",
   "imageUrl": "action://image",
   "indexPath": "index.html",
+  "iconPath": "resources/appicon.jpg",
   "defaultLang": "en",
   "screens": [
     "resources/screens/1.png",
